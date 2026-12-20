@@ -1,0 +1,3 @@
+ALTER TABLE requests ADD COLUMN receipt_version INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE package_orders ADD COLUMN receipt_version INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE gift_orders ADD COLUMN receipt_version INTEGER NOT NULL DEFAULT 0;
