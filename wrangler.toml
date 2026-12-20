@@ -1,0 +1,13 @@
+name = "massage-assistant"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+# Create a D1 database and replace this placeholder before deployment.
+[[d1_databases]]
+binding = "DB"
+database_name = "massage-assistant"
+database_id = "REPLACE_WITH_DATABASE_ID"
+

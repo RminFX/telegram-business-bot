@@ -1,0 +1,16 @@
+.dev.vars*
+.env*
+!.env.example
+.DS_Store
+.pending-secrets.json
+pending-secrets.json
+.wrangler/
+node_modules/
+coverage/
+backups/
+massage-backup-*.json
+local-data/
+*.sqlite
+*.sqlite3
+*.db
+

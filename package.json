@@ -1,0 +1,14 @@
+{
+  "name": "massage-assistant",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "test": "node --test",
+    "setup": "node scripts/setup.mjs",
+    "preflight": "node scripts/preflight.mjs",
+    "restore:d1": "node scripts/restore-d1.mjs"
+  }
+}
